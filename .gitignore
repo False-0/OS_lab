@@ -1,0 +1,11 @@
+bin/
+obj/
+*.log
+*.o
+*.d
+*.img
+*.asm
+*.sym
+-kernel
+-monitor
+-smp
